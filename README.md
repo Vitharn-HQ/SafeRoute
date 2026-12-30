@@ -1,21 +1,15 @@
-# SafeRoute | AI Spatial Awareness
-> A Vitarn-HQ Project Factory Production
+# SafeRoute — Vitharn Labs prototype
 
-![Accessibility Focus](https://img.shields.io/badge/Tech-Accessibility-yellow)
-![AI-Powered](https://img.shields.io/badge/AI-Spatial_Inference-blue)
-![Project Type](https://img.shields.io/badge/Category-Social_Impact-green)
+> Obstacle UI simulation. This is not a production service.
 
-## 🌟 Introduction
-SafeRoute is a life-changing navigation platform for the visually impaired. It uses advanced computer vision to turn a smartphone into a smart spatial radar, providing real-time audio and haptic feedback to ensure safe movement in any environment.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/backend/`: Real-time obstacle detection API (FastAPI).
-- `code/frontend/`: High-contrast accessibility dashboard (React).
-- `docs/`: Comprehensive accessibility reports and technical abstract.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the radar engine: `cd code/backend && python main.py`
-2. Start the SafeRoute terminal: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
